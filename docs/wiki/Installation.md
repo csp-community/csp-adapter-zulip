@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-You need Python >=3.10 on your machine to install `csp-adapter-zulip`.
+You need Python >=3.11 on your machine to install `csp-adapter-zulip`.
 
 ## Install with `pip`
 
